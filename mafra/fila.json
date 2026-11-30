@@ -133,6 +133,18 @@
         "municipais/sp/sao-paulo"
       ],
       "motivo": "25 clientes na capital. Só atualização semanal."
+    },
+    {
+      "id": "sorocaba",
+      "nome": "Sorocaba: código tributário, ISS e decretos municipais",
+      "prioridade": 7,
+      "onde": "actions",
+      "status": "a_construir",
+      "comando": "",
+      "pastas": [
+        "municipais/sp/sorocaba"
+      ],
+      "motivo": "Cliente novo em 24/11/2026"
     }
   ]
 }
